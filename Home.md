@@ -13,3 +13,8 @@ Here are links to external files:
 
 1- [Interview](https://drive.google.com/open?id=1R87HQnZ0oecyID0-EYekLTz8BcHuxBaq) : This is an interview with the Software Engineer, Yurika Ueno from Japan 
 
+
+2- [Persona](https://drive.google.com/open?id=1ASDTIPXXWbphrvNJHhttYrG09IRHqPJv): This a showcase of our prospective service users 
+
+
+3- [Research](https://drive.google.com/open?id=1YEU5gdAySa6iFnqmxrdSH30lsi7XIobW): This is about questions and doubts regarding importance of voice in technology and how the future looks like for these voice and its applications 
