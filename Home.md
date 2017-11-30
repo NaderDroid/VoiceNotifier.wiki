@@ -1,12 +1,15 @@
 Welcome to the EatersVoice wiki!
 
-What is EaterVoice?
+**What is EaterVoice?**
+
 EatersVoice is an alternative way of communication between restaurants and their clients. In many scenarios, restaurants face difficulties reaching their customers or also advertising their new and special products, menus, and also service updates. Difficulties can be in different forms, for instance, it can be related to connectivity, as the most common communication way is emails. However, lack of internet connection would cease this possibility. it also can be related to age or age demography, for instance some elderly people around the globe are illiterate. Hence, EatersVoice should provide a great alternative for that purpose.
 
-Why is EaterVoice?
+**Why is EaterVoice?**
+
 EaterVoice provides a useful alternative for the typical communication and advertising way that most of restaurants use nowadays. It's usefulness becomes clear when we express the many issues that face the typical communication way.
 
-Who is EaterVoice for?
+**Who is EaterVoice for?**
+
 As mentioned before, The scope of users can vary depending on the barreirs existed from using the typical communication way. For exmaple, speaking of eldely and uneduacateed demograpthy, they find the usefulness of this app as it helps eliminating the need of typing or even being a tech-geek to communicate with favorite restaurants. Another example of scope is those who are lack of internet or even have zero data connectivity. Therefore, this will provide a better chances for them to keep in touch with their favorites. 
 
 Here are links to external files:
