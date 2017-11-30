@@ -9,3 +9,7 @@ EaterVoice provides a useful alternative for the typical communication and adver
 Who is EaterVoice for?
 As mentioned before, The scope of users can vary depending on the barreirs existed from using the typical communication way. For exmaple, speaking of eldely and uneduacateed demograpthy, they find the usefulness of this app as it helps eliminating the need of typing or even being a tech-geek to communicate with favorite restaurants. Another example of scope is those who are lack of internet or even have zero data connectivity. Therefore, this will provide a better chances for them to keep in touch with their favorites. 
 
+Here are links to external files:
+
+1- [Interview](https://drive.google.com/open?id=1R87HQnZ0oecyID0-EYekLTz8BcHuxBaq) : This is an interview with the Software Engineer, Yurika Ueno from Japan 
+
