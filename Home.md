@@ -1,6 +1,4 @@
-![logo](https://ibb.co/nsbM76)
-
-
+![logo](https://image.ibb.co/ju8CEm/logo01.png)
 
 
 Welcome to the EatersVoice wiki!
