@@ -1,5 +1,6 @@
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/ju8CEm/logo01.png" alt="logo01" border="0" style="margin-left: 122px;"></a>
-
+<p align="center">
+  <img width="460" height="300" src="https://image.ibb.co/ju8CEm/logo01.png/460/300">
+</p>
 
 Welcome to the EatersVoice wiki!
 
