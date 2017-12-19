@@ -1,4 +1,4 @@
-![logo](https://image.ibb.co/ju8CEm/logo01.png)
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/ju8CEm/logo01.png" alt="logo01" border="0"></a>
 
 
 Welcome to the EatersVoice wiki!
